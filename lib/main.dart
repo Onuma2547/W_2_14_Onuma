@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:w2_14_onuma/square_volume.dart';
 import 'rectangle.dart';
 
 
@@ -14,12 +15,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+
       ),
       routes: {
         '/': (context) => MyHomePage(),
-        '/rectangle': (context) => Rectangle()
-
+        '/rectangle': (context) => Rectangle(),
+        '/square_volume' : (context) => Square(),
 
       },
       initialRoute: '/',
@@ -31,16 +32,18 @@ class MyHomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.deepOrange[50],
       body: SafeArea(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
+
           children: [
             Center(
               child: TextButton(
                 onPressed: () => Navigator.pushNamed(context, '/rectangle'),
                 child: Text('คำนวณพื้นที่สี่เหลี่ยม'),
                 style: TextButton.styleFrom(
-                  backgroundColor: const Color.fromARGB(255, 255, 196, 58),
+                  backgroundColor: Color.fromARGB(255, 255, 196, 58),
                   foregroundColor: Colors.white,
                   minimumSize: Size(300, 50),
                 ),
@@ -49,10 +52,10 @@ class MyHomePage extends StatelessWidget {
             SizedBox(height: 20),
             Center(
               child: TextButton(
-                onPressed: () => Navigator.pushNamed(context, '/'),
+                onPressed: () => Navigator.pushNamed(context, '/square_volume'),
                 child: Text('คำปริมาตรทรงสี่เหลี่ยม'),
                 style: TextButton.styleFrom(
-                  backgroundColor: const Color.fromARGB(255, 246, 100, 144),
+                  backgroundColor: Color.fromARGB(255, 246, 100, 144),
                   foregroundColor: Colors.white,
                   minimumSize: Size(300, 50),
                 ),

@@ -28,7 +28,7 @@ class RectangleState extends State<Rectangle> {
     return Scaffold(
       backgroundColor: Colors.grey[100],
       appBar: AppBar(
-        title: const Text(
+        title: Text(
           'คำนวณพื้นที่สี่เหลี่ยม',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
@@ -39,15 +39,15 @@ class RectangleState extends State<Rectangle> {
       ),
       body: SingleChildScrollView(
         child: Padding(
-          padding: const EdgeInsets.all(20.0),
+          padding: EdgeInsets.all(20.0),
           child: Column(
             children: [
-              const SizedBox(height: 20),
+              SizedBox(height: 20),
 
               // กล่องแสดงผล
               Container(
                 width: double.infinity,
-                padding: const EdgeInsets.all(20),
+                padding: EdgeInsets.all(20),
                 decoration: BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(15),
@@ -55,23 +55,23 @@ class RectangleState extends State<Rectangle> {
                 ),
                 child: Column(
                   children: [
-                    const Icon(
-                      Icons.square_foot,
+                    Icon(
+                      Icons.rectangle_sharp,
                       size: 50,
                       color: Colors.pinkAccent,
                     ),
-                    const SizedBox(height: 15),
+                    SizedBox(height: 15),
                     Text(
                       'กว้าง $_width ม. × ยาว $_length ม.',
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 18,
                         color: Colors.grey,
                       ),
                     ),
-                    const SizedBox(height: 10),
+                    SizedBox(height: 10),
                     Text(
                       'พื้นที่: $_area ตร.ม.',
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 30,
                         fontWeight: FontWeight.bold,
                         color: Colors.pinkAccent,
@@ -81,7 +81,7 @@ class RectangleState extends State<Rectangle> {
                 ),
               ),
 
-              const SizedBox(height: 30),
+              SizedBox(height: 30),
 
               // TextField ความกว้าง
               TextField(
@@ -90,20 +90,20 @@ class RectangleState extends State<Rectangle> {
                 decoration: InputDecoration(
                   labelText: 'ความกว้าง',
                   hintText: 'กรอกความกว้าง (เมตร)',
-                  prefixIcon: const Icon(Icons.straighten, color: Colors.pinkAccent),
+                  prefixIcon: Icon(Icons.straighten, color: Colors.pinkAccent),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
-                    borderSide: const BorderSide(color: Colors.pink, width: 2),
+                    borderSide: BorderSide(color: Colors.pink, width: 2),
                   ),
                   filled: true,
                   fillColor: Colors.white,
                 ),
               ),
 
-              const SizedBox(height: 20),
+              SizedBox(height: 20),
 
               // TextField ความยาว
               TextField(
@@ -112,20 +112,20 @@ class RectangleState extends State<Rectangle> {
                 decoration: InputDecoration(
                   labelText: 'ความยาว',
                   hintText: 'กรอกความยาว (เมตร)',
-                  prefixIcon: const Icon(Icons.straighten, color: Colors.pink),
+                  prefixIcon: Icon(Icons.straighten, color: Colors.pink),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
-                    borderSide: const BorderSide(color: Colors.pinkAccent, width: 2),
+                    borderSide: BorderSide(color: Colors.pinkAccent, width: 2),
                   ),
                   filled: true,
                   fillColor: Colors.white,
                 ),
               ),
 
-              const SizedBox(height: 30),
+              SizedBox(height: 30),
 
               // ปุ่มคำนวณ
               SizedBox(
@@ -143,7 +143,7 @@ class RectangleState extends State<Rectangle> {
                   ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
-                    children: const [
+                    children: [
                       Icon(Icons.calculate, size: 24),
                       SizedBox(width: 10),
                       Text(
